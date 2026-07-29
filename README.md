@@ -8,11 +8,10 @@
 
 ## 👋 About Me
 
-- 🎓 B.E. in Computer Science & Engineering, KCG College of Technology (Anna University)
+- 🎓 B.E. in Computer Science & Engineering
 - 🧪 QA Apprentice at **Electronics Test & Development Centre (ETDC)**, a Govt. of India body under STQC certification
 - 🤖 Working toward a career in **AI Engineering**, with a focus on fintech applications
-- 📚 Preparing for **MSc in AI/ML** abroad (targeting 2027 intake)
-- 🗾 Structure my self-study using Japanese productivity principles — *shuchu* (focus), *kakikomi* (active note-taking), *fukushu* (review), *ganbaru* (perseverance)
+
 
 ## 🚀 Currently
 
