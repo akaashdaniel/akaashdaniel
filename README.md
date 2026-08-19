@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=250&section=header&text=Akaash%20Daniel&fontSize=42&fontAlignY=36&fontColor=ffffff&animation=fadeIn&desc=Aspiring%20AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=16)
+![Header](assets/banner.svg)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+DiseaseGPT+%F0%9F%A9%BA;QA+Apprentice+%40+ETDC+(Govt.+of+India);Preparing+for+MSc+in+AI+%2F+Fintech;Self-taught+in+Math%2C+DSA+%26+ML)](https://git.io/typing-svg)
 
@@ -12,6 +12,7 @@
 - 🧪 QA Apprentice at **Electronics Test & Development Centre (ETDC)**, a Govt. of India body under STQC certification
 - 🤖 Working toward a career in **AI Engineering**, with a focus on fintech applications
 
+---
 
 ## 🚀 Currently
 
@@ -19,6 +20,8 @@
 - 🌱 Working through the DeepLearning.AI **Deep Learning Specialization**
 - 📝 Preparing for **IELTS Academic** (target Band 8.0+)
 - 👀 Open to AI/ML and fintech-adjacent opportunities
+
+---
 
 ## 🌟 Featured Projects
 
@@ -63,6 +66,8 @@ Personal developer portfolio built in React, featuring **Rocky** — an animated
 
 </details>
 
+---
+
 ## 🛠️ Tech Stack
 
 <table width="100%">
@@ -104,22 +109,26 @@ Personal developer portfolio built in React, featuring **Rocky** — an animated
 **Tools**
 <br><br>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="36" height="36" alt="GitHub" title="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
 
 </td>
 </tr>
 </table>
 
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akaashdaniel&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akaashdaniel&layout=compact&theme=tokyonight&hide_border=true" width="35%" />
+<img src="https://github-readme-stats.vercel.app/api?username=akaashdaniel&show_icons=true&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akaashdaniel&layout=compact&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=C9D1D9" width="35%" />
 
-<img src="https://streak-stats.demolab.com/?user=akaashdaniel&theme=tokyonight&hide_border=true" width="60%" />
+<img src="https://streak-stats.demolab.com/?user=akaashdaniel&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=E6E1FF&sideNums=E6E1FF&dates=8B8FA3" width="60%" />
 
 </div>
+
+---
 
 ## 🏅 Milestones
 
@@ -127,6 +136,8 @@ Personal developer portfolio built in React, featuring **Rocky** — an animated
 - 🧪 QA Apprentice at a **STQC-certified Govt. of India body** (ETDC)
 - 📊 Built and shipped 4+ end-to-end ML/AI projects, from data pipeline to deployed dashboard
 - 🎯 Currently working toward IELTS Academic Band 8.0+ and MSc applications for 2027 intake
+
+---
 
 ## 📫 Connect with Me
 
@@ -142,6 +153,6 @@ Personal developer portfolio built in React, featuring **Rocky** — an animated
 
 *"Code. Learn. Build. Repeat."*
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
+![Footer](assets/footer.svg)
 
 </div>
