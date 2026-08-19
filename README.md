@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](assets/banner.svg)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Akaash%20Daniel&fontSize=42&fontAlignY=36&fontColor=E6E1FF&animation=fadeIn&desc=Aspiring%20AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=16)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+DiseaseGPT+%F0%9F%A9%BA;QA+Apprentice+%40+ETDC+(Govt.+of+India);Preparing+for+MSc+in+AI+%2F+Fintech;Self-taught+in+Math%2C+DSA+%26+ML)](https://git.io/typing-svg)
 
@@ -153,6 +153,6 @@ Personal developer portfolio built in React, featuring **Rocky** — an animated
 
 *"Code. Learn. Build. Repeat."*
 
-![Footer](assets/footer.svg)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer)
 
 </div>
