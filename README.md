@@ -121,10 +121,10 @@ Personal developer portfolio built in React, featuring **Rocky** — an animated
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akaashdaniel&show_icons=true&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akaashdaniel&layout=compact&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=C9D1D9" width="35%" />
+<img src="https://github-stats-extended.vercel.app/api?username=akaashdaniel&show_icons=true&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" width="49%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=akaashdaniel&layout=compact&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=C9D1D9" width="35%" />
 
-<img src="https://streak-stats.demolab.com/?user=akaashdaniel&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=E6E1FF&sideNums=E6E1FF&dates=8B8FA3" width="60%" />
+<img src="https://streak-stats.demolab.com/?user=akaashdaniel&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=E6E1FF&sideNums=E6E1FF&dates=8B8FA3&refresh=1" width="60%" />
 
 </div>
 
